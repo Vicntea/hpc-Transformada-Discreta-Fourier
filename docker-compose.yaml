@@ -1,0 +1,8 @@
+services:
+  benchmark:
+    build: .
+    volumes: [".:/app"]
+    entrypoint: ["/app/entrypoint.sh"]
+    stdin_open: true # Permite interactuar con el menú
+    tty: true
+    shm_size: '2gb'

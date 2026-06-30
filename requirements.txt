@@ -1,0 +1,7 @@
+codecarbon
+matplotlib
+numpy
+psutil
+pybind11
+ray
+setuptools
